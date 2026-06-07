@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Romantic Game for Sinu 💖</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      padding: 40px;
+      color: #fff;
+    }
+    h1 {
+      font-size: 45px;
+      animation: heartbeat 1s infinite;
+    }
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+    .question {
+      font-size: 25px;
+      margin: 20px;
+    }
+    .btn {
+      background: #fff;
+      color: #ff0066;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 30px;
+      font-size: 20px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #ff3399;
+      color: #fff;
+      transform: scale(1.1);
+    }
+    #result {
+      font-size: 22px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <h1>💍 Future Wife Game for Sinu 💍</h1>
+  <p>Welcome Sinu! Ready for some fun, romance & laughter? 😍😂</p>
+
+  <div class="question">Q1: Sinu, guess who loves you the most? 💖</div>
+  <button class="btn" onclick="document.getElementById('result').innerHTML='Of course, Kishan Sir! 😘'">Click Me</button>
+
+  <div class="question">Q2: Agar Sinu naraz ho gayi to kya hoga? 😅</div>
+  <button class="btn" onclick="document.getElementById('result').innerHTML='Main roz chocolates dunga 🍫💕'">Chocolate</button>
+  <button class="btn" onclick="document.getElementById('result').innerHTML='Main romantic shayari sunauga 🌹💞'">Shayari</button>
+
+  <div class="question">Q3: Sinu ki smile ka effect? 😍</div>
+  <button class="btn" onclick="document.getElementById('result').innerHTML='Dil ki dhadkan double ho jati hai ❤️🔥'">Answer</button>
+
+  <div class="question">Q4: Agar Sinu “I Love You” bole to? 💕</div>
+  <button class="btn" onclick="document.getElementById('result').innerHTML='Main duniya ka sabse khush insaan ban jaunga 😍🌎'">Answer</button>
+
+  <div id="result"></div>
+
+  <p style="margin-top:40px; font-size:20px;">💖 Sinu, tu meri princess hai 👑, meri future wife hai 💍, aur meri duniya hai 🌎💞</p>
+</body>
+</html>
